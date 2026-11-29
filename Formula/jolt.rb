@@ -2,9 +2,9 @@
 class Jolt < Formula
   desc "Coding agent for the terminal that reports whether the work really finished"
   homepage "https://github.com/vendyluo/homebrew-tap"
-  url "https://github.com/vendyluo/homebrew-tap/releases/download/jolt-v0.23.0/jolt-0.23.0-macos-aarch64.tar.gz"
-  version "0.23.0"
-  sha256 "be18c49a24c5b3d3108b1c5eb4db19540262b211e3875869ae38c09a4687e3cb"
+  url "https://github.com/vendyluo/homebrew-tap/releases/download/jolt-v0.23.1/jolt-0.23.1-macos-aarch64.tar.gz"
+  version "0.23.1"
+  sha256 "9a9e6bf9689e4c794120e7911bdc2d31bbae2dc040ca24be1cd780f1101b1f4a"
   license :cannot_represent
 
   depends_on arch: :arm64
